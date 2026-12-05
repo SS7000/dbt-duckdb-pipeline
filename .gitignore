@@ -17,5 +17,3 @@ logs/
 
 # dbt generated files
 .user.yml
-/docs/assets/
-/docs/info_schema/
